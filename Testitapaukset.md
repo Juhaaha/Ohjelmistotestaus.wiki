@@ -1,8 +1,8 @@
-1. samoilla tunnuksilla kirjautuminen usealla koneella.
+1.samoilla tunnuksilla kirjautuminen usealla koneella.
  -Rekisteröidy  contriboard.n4sjamk.org
 - kirjaudu usealla koneella palveluun
 
-2. Ticketin yhtäaikainen muokkaus
+2.Ticketin yhtäaikainen muokkaus
 - luo board
 -luo boardiin ticketti
  - Muokkaa tickettiä usealla koneella samaan aikaan
