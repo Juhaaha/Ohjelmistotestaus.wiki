@@ -11,8 +11,8 @@
 3.Boardin yhtäaikainen muokkaaminen & poistaminen
 - valitse board
 - avaa muokkaus-valikko
--poista toisella selaimella ko. board.
--tallenna boardiin tehdyt muutokset
+- poista toisella selaimella ko. board.
+- tallenna boardiin tehdyt muutokset
 
 -> Vaikka board on poistettu, pystyy sen tietoja vielä muokkaamaan
 
