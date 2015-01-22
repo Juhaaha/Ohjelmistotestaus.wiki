@@ -8,8 +8,14 @@
 - Muokkaa tickettiä usealla koneella samaan aikaan
 - katso mitä tapahtuu :DDD
 
-3.Boardin muokkaaminen / poistaminen kun tickettiä ollaan muokkaamassa
-- muokkaa toisella koneella boardia / poista se kun olet toisella koneella muokkaamassa ko. boardin tikettiä
+3.Boardin yhtäaikainen muokkaaminen & poistaminen
+- valitse board
+- avaa muokkaus-valikko
+-poista toisella selaimella ko. board.
+-tallenna boardiin tehdyt muutokset
+
+-> Vaikka board on poistettu, pystyy sen tietoja vielä muokkaamaan
+
 
 4.Saman nimisen boardin luominen
 - Luo uusi boardi, jolla on sama nimi kuin edellä luodulla
