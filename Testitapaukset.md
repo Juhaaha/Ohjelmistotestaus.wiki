@@ -26,9 +26,9 @@
 
 6. ticketin muokkaus samalla kun boardi poistetaan
 - luo board
--luo boardiin ticketti
--avaa ticketin muokkaus-ikkuna
--avaa toisella selaimella boardin poisto-ikkuna
--tallenna tickettiin tehdyt muutokset
+- luo boardiin ticketti
+- avaa ticketin muokkaus-ikkuna
+- avaa toisella selaimella boardin poisto-ikkuna
+- tallenna tickettiin tehdyt muutokset
 
 -> Tickettiä pystyy muokkaamaan, vaikka board olisi poistettu. uusia tickettejä ei pysty tekemään
