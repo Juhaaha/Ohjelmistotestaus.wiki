@@ -22,9 +22,7 @@
 
 -> usean samannimisen boardin luonnissa ei pitäisi olla ongelmaa
 
-5.samoilla tunnuksilla rekisteröinti yhtä aikaa
-
-6. ticketin muokkaus samalla kun boardi poistetaan
+5.ticketin muokkaus samalla kun boardi poistetaan
 - luo board
 - luo boardiin ticketti
 - avaa ticketin muokkaus-ikkuna
