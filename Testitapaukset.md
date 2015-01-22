@@ -1,5 +1,5 @@
 1.samoilla tunnuksilla kirjautuminen usealla koneella.
- -Rekisteröidy  contriboard.n4sjamk.org
+ -rekisteröidy  contriboard.n4sjamk.org
 - kirjaudu usealla koneella palveluun
 
 2.Ticketin yhtäaikainen muokkaus
