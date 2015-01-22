@@ -1,4 +1,4 @@
-1.samoilla tunnuksilla kirjautuminen usealla koneella.
+1.samoilla tunnuksilla kirjautuminen usealla koneella
  -rekisteröidy  contriboard.n4sjamk.org
 - kirjaudu usealla koneella palveluun
 
@@ -20,4 +20,15 @@
 4.Saman nimisen boardin luominen
 - Luo uusi boardi, jolla on sama nimi kuin edellä luodulla
 
+-> usean samannimisen boardin luonnissa ei pitäisi olla ongelmaa
+
 5.samoilla tunnuksilla rekisteröinti yhtä aikaa
+
+6. ticketin muokkaus samalla kun boardi poistetaan
+- luo board
+-luo boardiin ticketti
+-avaa ticketin muokkaus-ikkuna
+-avaa toisella selaimella boardin poisto-ikkuna
+-tallenna tickettiin tehdyt muutokset
+
+-> Tickettiä pystyy muokkaamaan, vaikka board olisi poistettu. uusia tickettejä ei pysty tekemään
