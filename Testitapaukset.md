@@ -2,7 +2,7 @@
 passu: 12345678
 
 1.samoilla tunnuksilla kirjautuminen usealla koneella
--kirjaudu usealla koneella palveluun contriboard.n4sjamk.org
+- kirjaudu usealla koneella palveluun contriboard.n4sjamk.org
 
 2.Ticketin yhtäaikainen muokkaus
 - luo board
@@ -24,8 +24,8 @@ passu: 12345678
 
 4.Saman nimisen boardin luominen
 - Luo uusi boardi, jolla on sama nimi kuin edellä luodulla
--Pos: Samanniminen boardi luodaan
--Neg: 
+- Pos: Samanniminen boardi luodaan
+- Neg: 
 
 
 
