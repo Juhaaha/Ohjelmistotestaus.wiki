@@ -19,13 +19,12 @@ passu: 12345678
 - Pos:Käyttäjä viedään takaisin boards-sivulle, mikäli selailee poistettua boardia
 - Neg: Poistetun boardin tietoja pystyy muokkaamaan, jos edit ikkuna oli auki samaan aikaan kun board poistettiin toisella selaimella
 
--> Vaikka board on poistettu, pystyy sen tietoja vielä muokkaamaan
 
 
 4.Saman nimisen boardin luominen
 - Luo uusi boardi, jolla on sama nimi kuin edellä luodulla
 - Pos: Samanniminen boardi luodaan
-- Neg: 
+- Neg: Luotu boardi "overrideäisi" vanhan
 
 
 
@@ -33,7 +32,8 @@ passu: 12345678
 - luo board
 - luo boardiin ticketti
 - avaa ticketin muokkaus-ikkuna
-- avaa toisella selaimella boardin poisto-ikkuna
+- poista board toisell selaimella
 - tallenna tickettiin tehdyt muutokset
+- Neg: Tickettiä pystyy muokkaamaan, vaikka boardi poistetaan
+-Pos: Ticketti poistetaan samalla kun boardi poistetaan
 
--> Tickettiä pystyy muokkaamaan, vaikka board olisi poistettu. uusia tickettejä ei pysty tekemään
