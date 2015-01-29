@@ -35,5 +35,5 @@ passu: 12345678
 - poista board toisell selaimella
 - tallenna tickettiin tehdyt muutokset
 - Neg: Tickettiä pystyy muokkaamaan, vaikka boardi poistetaan
--Pos: Ticketti poistetaan samalla kun boardi poistetaan
+- Pos: Ticketti poistetaan samalla kun boardi poistetaan
 
