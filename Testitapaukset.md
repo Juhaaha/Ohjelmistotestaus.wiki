@@ -1,26 +1,33 @@
+testi123@gmail.com
+passu: 12345678
+
 1.samoilla tunnuksilla kirjautuminen usealla koneella
- -rekisteröidy  contriboard.n4sjamk.org
-- kirjaudu usealla koneella palveluun
+- kirjaudu usealla koneella palveluun contriboard.n4sjamk.org
 
 2.Ticketin yhtäaikainen muokkaus
 - luo board
 -luo boardiin ticketti
 - Muokkaa tickettiä usealla koneella samaan aikaan
-- katso mitä tapahtuu :DDD
+Pos: "Uusimman" muokkauksen sisältö pitäisi jäädä tickettiin
+Neg: Contriboard jää jumiin
 
 3.Boardin yhtäaikainen muokkaaminen & poistaminen
 - valitse board
 - avaa muokkaus-valikko
 - poista toisella selaimella ko. board.
 - tallenna boardiin tehdyt muutokset
+Pos:Käyttäjä viedään takaisin boards-sivulle, mikäli selailee poistettua boardia
+Neg: Poistetun boardin tietoja pystyy muokkaamaan, jos edit ikkuna oli auki samaan aikaan kun board poistettiin toisella selaimella
 
 -> Vaikka board on poistettu, pystyy sen tietoja vielä muokkaamaan
 
 
 4.Saman nimisen boardin luominen
 - Luo uusi boardi, jolla on sama nimi kuin edellä luodulla
+Pos: Samanniminen boardi luodaan
+Neg: 
 
--> usean samannimisen boardin luonnissa ei pitäisi olla ongelmaa
+
 
 5.ticketin muokkaus samalla kun boardi poistetaan
 - luo board
