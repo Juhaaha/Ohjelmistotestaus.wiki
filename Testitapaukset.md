@@ -1,4 +1,4 @@
-testi123@gmail.com
+ testi123@gmail.com
 passu: 12345678
 
 1.samoilla tunnuksilla kirjautuminen usealla koneella
@@ -12,10 +12,10 @@ passu: 12345678
 -Neg: Contriboard jää jumiin
 
 3.Boardin yhtäaikainen muokkaaminen & poistaminen
-- valitse board
-- avaa muokkaus-valikko
-- poista toisella selaimella ko. board.
-- tallenna boardiin tehdyt muutokset
+-valitse board
+-avaa muokkaus-valikko
+-poista toisella selaimella ko. board.
+-tallenna boardiin tehdyt muutokset
 -Pos:Käyttäjä viedään takaisin boards-sivulle, mikäli selailee poistettua boardia
 -Neg: Poistetun boardin tietoja pystyy muokkaamaan, jos edit ikkuna oli auki samaan aikaan kun board poistettiin toisella selaimella
 
