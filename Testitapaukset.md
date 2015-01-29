@@ -2,12 +2,12 @@ testi123@gmail.com
 passu: 12345678
 
 1.samoilla tunnuksilla kirjautuminen usealla koneella
-- kirjaudu usealla koneella palveluun contriboard.n4sjamk.org
+-kirjaudu usealla koneella palveluun contriboard.n4sjamk.org
 
 2.Ticketin yhtäaikainen muokkaus
 - luo board
 -luo boardiin ticketti
-- Muokkaa tickettiä usealla koneella samaan aikaan
+-Muokkaa tickettiä usealla koneella samaan aikaan
 -Pos: "Uusimman" muokkauksen sisältö pitäisi jäädä tickettiin
 -Neg: Contriboard jää jumiin
 
