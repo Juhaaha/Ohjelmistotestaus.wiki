@@ -37,3 +37,33 @@ passu: 12345678
 - Neg: Tickettiä pystyy muokkaamaan, vaikka boardi poistetaan
 - Pos: Ticketti poistetaan samalla kun boardi poistetaan
 
+
+6. Viestin lähettäminen tekniseen tukeen
+- mene pääsivulle
+- kirjaudu sisään
+- klikkaa kysymysmerkkiä
+- kirjoita viesti kenttään ja lisää screenshot tarvittaessa
+- paina Next-painiketta
+
+7. Scrollauksen toimiminen, kun boardeja on paljon
+- mene pääsivulle
+-kirjaudu sisään
+- paina Create board-painiketta
+- toista, kunnes kaikki luodut boardit eivät mahdu  näytölle
+- Pos: sivun reunaan ilmestyy scrollbar
+- Neg: Scrollaus ei toimi
+
+8.  Rekisteröinnin syntaxin tarkistus
+- Tee uusi käyttäjä tunnus
+- laita email kohtaan sattumanvarainen merkkijono
+- laita Confirm Password- kenttään eri salasana
+- Pos : Regex toimii, ja rekisteröinti ei onnistu, salasanojen tulee olla samat
+- Pos: Rekisteröinti onnistuu
+
+9. Useamman boardin poistaminen Shift:n avulla
+- mene pääsivulle
+- kirjaudu sisään
+- luo 2-3 boardia
+- kokeile, voiko shift- nappia käyttää useamman boardin valinnassa
+- Pos: Shift toimii, ja useamman boardin voi poistaa shift:a hyödyntäen
+- Neg: Tapahtuu virhe, ja sivu pitää refreshata.
