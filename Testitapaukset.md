@@ -38,14 +38,14 @@ passu: 12345678
 - Pos: Ticketti poistetaan samalla kun boardi poistetaan
 
 
-6. Viestin lähettäminen tekniseen tukeen
+6.Viestin lähettäminen tekniseen tukeen
 - mene pääsivulle
 - kirjaudu sisään
 - klikkaa kysymysmerkkiä
 - kirjoita viesti kenttään ja lisää screenshot tarvittaessa
 - paina Next-painiketta
 
-7. Scrollauksen toimiminen, kun boardeja on paljon
+7.Scrollauksen toimiminen, kun boardeja on paljon
 - mene pääsivulle
 -kirjaudu sisään
 - paina Create board-painiketta
@@ -53,14 +53,14 @@ passu: 12345678
 - Pos: sivun reunaan ilmestyy scrollbar
 - Neg: Scrollaus ei toimi
 
-8.  Rekisteröinnin syntaxin tarkistus
+8.Rekisteröinnin syntaxin tarkistus
 - Tee uusi käyttäjä tunnus
 - laita email kohtaan sattumanvarainen merkkijono
 - laita Confirm Password- kenttään eri salasana
 - Pos : Regex toimii, ja rekisteröinti ei onnistu, salasanojen tulee olla samat
 - Pos: Rekisteröinti onnistuu
 
-9. Useamman boardin poistaminen Shift:n avulla
+9.Useamman boardin poistaminen Shift:n avulla
 - mene pääsivulle
 - kirjaudu sisään
 - luo 2-3 boardia
