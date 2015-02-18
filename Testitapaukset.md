@@ -59,3 +59,7 @@ passu: 12345678
 - kokeile, voiko shift- nappia käyttää useamman boardin valinnassa
 
 10.Boardin liikuttaminen
+-kirjaudu kahdella koneella/ selaimella contriboardiin
+-liikuta luotua boardia
+
+11.
