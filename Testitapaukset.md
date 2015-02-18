@@ -8,23 +8,19 @@ passu: 12345678
 - luo board
 - luo boardiin ticketti
 - Muokkaa tickettiä usealla koneella samaan aikaan
-- Pos: "Uusimman" muokkauksen sisältö pitäisi jäädä tickettiin
-- Neg: Contriboard jää jumiin
+
 
 3.Boardin yhtäaikainen muokkaaminen & poistaminen
 - valitse board
 - avaa muokkaus-valikko
 - poista toisella selaimella ko. board.
 - tallenna boardiin tehdyt muutokset
-- Pos:Käyttäjä viedään takaisin boards-sivulle, mikäli selailee poistettua boardia
-- Neg: Poistetun boardin tietoja pystyy muokkaamaan, jos edit ikkuna oli auki samaan aikaan kun board poistettiin toisella selaimella
+
 
 
 
 4.Saman nimisen boardin luominen
 - Luo uusi boardi, jolla on sama nimi kuin edellä luodulla
-- Pos: Samanniminen boardi luodaan
-- Neg: Luotu boardi "overrideäisi" vanhan
 
 
 
@@ -34,8 +30,7 @@ passu: 12345678
 - avaa ticketin muokkaus-ikkuna
 - poista board toisell selaimella
 - tallenna tickettiin tehdyt muutokset
-- Neg: Tickettiä pystyy muokkaamaan, vaikka boardi poistetaan
-- Pos: Ticketti poistetaan samalla kun boardi poistetaan
+
 
 
 6.Viestin lähettäminen tekniseen tukeen
@@ -50,20 +45,17 @@ passu: 12345678
 -kirjaudu sisään
 - paina Create board-painiketta
 - toista, kunnes kaikki luodut boardit eivät mahdu  näytölle
-- Pos: sivun reunaan ilmestyy scrollbar
-- Neg: Scrollaus ei toimi
+
 
 8.Rekisteröinnin syntaxin tarkistus
 - Tee uusi käyttäjä tunnus
 - laita email kohtaan sattumanvarainen merkkijono
 - laita Confirm Password- kenttään eri salasana
-- Pos : Regex toimii, ja rekisteröinti ei onnistu, salasanojen tulee olla samat
-- Pos: Rekisteröinti onnistuu
 
 9.Useamman boardin poistaminen Shift:n avulla
 - mene pääsivulle
 - kirjaudu sisään
 - luo 2-3 boardia
 - kokeile, voiko shift- nappia käyttää useamman boardin valinnassa
-- Pos: Shift toimii, ja useamman boardin voi poistaa shift:a hyödyntäen
-- Neg: Tapahtuu virhe, ja sivu pitää refreshata.
+
+10.Boardin liikuttaminen
