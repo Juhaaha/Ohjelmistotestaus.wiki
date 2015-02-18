@@ -61,5 +61,29 @@ passu: 12345678
 10.Boardin liikuttaminen
 -kirjaudu kahdella koneella/ selaimella contriboardiin
 -liikuta luotua boardia
+-boardin uusi sijainti pitäisi päivittyä muillekin selaimille
 
-11.
+11.Uloskirjautuminen toisella selaimella
+-ole kirjautuneena contriboard.n4sjamk.org usealla selaimella samaan aikaan
+-kirjaudu ulos jollakin selaimista
+-päivitä sivu muilla selaimilla
+
+12.Väärällä sähköpostiosoitteella rekisteröinti
+-luo uusi tunnus
+-keksi uusi sähköpostiosoite (esim. asd@student.jamk.fi / asd@ggogogogosad.com)
+-mikäli rekisteröinti onnistuu, ei ohjelma tarkista missään vaiheessa, että sähköpostiosoite on oikeasti olemassa
+
+13.Salasanojen tarkistus
+-mene rekisteröinti sivulle
+-syötä Password ja confirm password- kenttiin eri salasanat
+
+14.Boardin taustan muuttaminen
+-valitse board
+- klikkaa maisema- kuvaa
+-valitse boardille tausta
+- apply
+
+15.Ticketin liikutus
+-luo boardiin ticket
+-liikuta ticket boardin reunojen ulkopuolelle
+
